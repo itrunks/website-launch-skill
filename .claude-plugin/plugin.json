@@ -1,0 +1,9 @@
+{
+  "name": "website-launch",
+  "version": "1.0.0",
+  "description": "Launch a website properly: theme, SEO, Cloudflare Workers hosting with one canonical https origin, business email DNS, Google Search Console, Bing, GA4, and a live 8-point launch audit.",
+  "author": { "name": "itrunks" },
+  "repository": "https://github.com/itrunks/website-launch-skill",
+  "license": "MIT",
+  "keywords": ["website", "seo", "cloudflare", "search-console", "google-analytics", "bing", "launch-checklist"]
+}

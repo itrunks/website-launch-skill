@@ -1,0 +1,10 @@
+# Copy to .gitignore
+.DS_Store
+.vscode/
+.idea/
+.claude/
+.wrangler/
+node_modules/
+.dev.vars
+.env
+.env.*

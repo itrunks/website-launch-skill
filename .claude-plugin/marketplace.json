@@ -1,0 +1,11 @@
+{
+  "name": "website-launch-skill",
+  "owner": { "name": "itrunks" },
+  "plugins": [
+    {
+      "name": "website-launch",
+      "source": "./",
+      "description": "Take a static website from files on disk to a properly launched, indexed and measured site, with a live launch audit."
+    }
+  ]
+}

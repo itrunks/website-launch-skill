@@ -1,0 +1,14 @@
+# Copy to .assetsignore — only the built site is public.
+.git
+.gitignore
+.assetsignore
+.wrangler
+.claude
+.DS_Store
+node_modules
+wrangler.jsonc
+_src
+worker
+*.md
+.dev.vars
+.env*
